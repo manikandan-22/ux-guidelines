@@ -14,7 +14,7 @@ ln -s "$(pwd)/guidelines.md" ~/.claude/skills/ux-guidelines/SKILL.md
 Or clone directly into your skills directory:
 
 ```bash
-git clone https://github.com/manikandan-22/guidelines ~/.claude/skills/ux-guidelines
+git clone https://github.com/manikandan-22/ux-guidelines ~/.claude/skills/ux-guidelines
 mv ~/.claude/skills/ux-guidelines/guidelines.md ~/.claude/skills/ux-guidelines/SKILL.md
 ```
 
